@@ -37,12 +37,12 @@
 
 ## 怎么用
 
-1. 双击 [SafeQuit.app](/Users/shenxipeng/Documents/Codex/2026-08-10/new-chat-2/outputs/ProxySafeShutdown/SafeQuit.app)
+1. 双击 [SafeQuit.app](./SafeQuit.app)
 2. 按弹窗提示继续
 3. 如果系统代理已经清掉，就直接确认关机
 4. 如果还没清掉，再选择是否允许管理员权限继续清理
 
 ## 源码
 
-- [SafeQuit.sh](/Users/shenxipeng/Documents/Codex/2026-08-10/new-chat-2/outputs/ProxySafeShutdown/SafeQuit.sh)
-- [SafeQuit.app](/Users/shenxipeng/Documents/Codex/2026-08-10/new-chat-2/outputs/ProxySafeShutdown/SafeQuit.app)
+- [SafeQuit.sh](./SafeQuit.sh)
+- [SafeQuit.app](./SafeQuit.app)
